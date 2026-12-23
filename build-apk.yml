@@ -44,16 +44,11 @@ jobs:
           fi
           ls -la build_src
 
-      - name: Download sherpa-onnx native Android AAR
+      - name: Download sherpa-onnx native Android AAR (v1.13.8 with espeak-ng/Piper)
         run: |
           mkdir -p build_src/app/libs
-          AAR_URL=$(curl -sL "https://api.github.com/repos/k2-fsa/sherpa-onnx/releases/latest" \
-            | jq -r '.assets[] | select(.name | test("^sherpa-onnx-[0-9.]+\\.aar$")) | .browser_download_url' \
-            | head -n 1 || true)
-          if [ -z "$AAR_URL" ] || [ "$AAR_URL" = "null" ]; then
-            AAR_URL="https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.13.8/sherpa-onnx-1.13.8.aar"
-          fi
-          echo "Downloading sherpa-onnx AAR from: $AAR_URL"
+          AAR_URL="https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.13.8/sherpa-onnx-1.13.8.aar"
+          echo "Downloading sherpa-onnx AAR (pinned v1.13.8 for espeak-ng/Piper support) from: $AAR_URL"
           curl -fSL --retry 3 -o build_src/app/libs/sherpa-onnx.aar "$AAR_URL"
           ls -lh build_src/app/libs/sherpa-onnx.aar
 
