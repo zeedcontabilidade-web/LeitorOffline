@@ -1,6 +1,6 @@
 # Lector Offline — Android (Kotlin / Jetpack Compose)
 
-Aplicativo de leitura offline (PDF, EPUB e TXT) e áudio em **Kotlin / Jetpack Compose** para Android (**`LectorClone`**, versão **v1.17.6 • build 40**, Android 8.0+ / `minSdk 26`, `targetSdk 34`).
+Aplicativo de leitura offline (PDF, EPUB e TXT) e áudio em **Kotlin / Jetpack Compose** para Android (**`LectorClone`**, versão **v2.0• build 40**, Android 8.0+ / `minSdk 26`, `targetSdk 34`).
 
 ## Principais recursos
 - **Identidade visual âmbar** com transições suaves, barra inferior animada e temas **Claro** (`#D97706`), **Escuro** (`#F59E0B`) e **Sépia** (`#9A4A10`).
@@ -22,13 +22,6 @@ Aplicativo de leitura offline (PDF, EPUB e TXT) e áudio em **Kotlin / Jetpack C
 - **Português — PT-BR (7):** Narrador PT-BR (Profundo), Narrador PT-BR (Documentário), Narrador Português Claro, Narrador Português Claro II, Jovem Narrador Português, Narrador Expressivo Português e Narrador Claro Português.
 - **Espanhol — ES (7):** Narrador Español Original, Narrador Español Castellano, GABRIEL VO (Español Profundo), Narrador Profundo (Español), Deep Español (Audiobook), Narrador Masculino Serio e Narrador Español Claro.
 - **Inglês — EN (2):** British Narrator e Everyday English Narrator.
-
-## Como compilar o APK no GitHub Actions
-1. Acesse o repositório privado **`zeedcontabilidade-web/Leitor-Offline`**.
-2. Envie o arquivo **`LectorClone_v1.17.6_AndroidProject.zip`** para a raiz do repositório (removendo versões `.zip` anteriores, se houver).
-3. Mantenha o workflow em **`.github/workflows/build-apk.yml`**.
-4. Abra a aba **Actions**, execute o workflow e aguarde ficar verde.
-5. Role até **Artifacts** e baixe o APK gerado.
 
 ## Como instalar no Android
 1. Baixe o `.apk` gerado no GitHub Actions para o celular.
