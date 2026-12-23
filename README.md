@@ -27,3 +27,9 @@ Aplicativo de leitura offline (PDF, EPUB e TXT) e áudio em **Kotlin / Jetpack C
 1. Baixe o `.apk` gerado no GitHub Actions para o celular.
 2. Abra o arquivo e, se o Android pedir, autorize **Instalar apps desconhecidos** para o navegador ou gerenciador de arquivos.
 3. Na 1ª abertura, escolha o idioma (**Português**, **Español** ou **English**) e, na aba **Vozes**, configure sua chave gratuita de `fish.audio`.
+
+## Me pague um café
+
+Este aplicativo é **gratuito**. Se ele te ajudou no dia a dia e você quiser contribuir com o desenvolvimento e futuras atualizações, pode me pagar um café pelo Pix:
+
+- **Chave Pix (aleatória):** `178e9d05-aa07-435a-8434-ad3484ad98c9`
